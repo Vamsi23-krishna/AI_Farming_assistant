@@ -1,0 +1,30 @@
+{% extends 'assistant/base.html' %}
+
+{% block content %}
+
+<h2>Crop Recommendation</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<label>Soil Type</label>
+<input type="text" name="soil">
+
+<label>Temperature</label>
+<input type="number" name="temperature">
+
+<label>Humidity</label>
+<input type="number" name="humidity">
+
+<button type="submit">Predict Crop</button>
+
+</form>
+
+{% if result %}
+
+<h3>Recommended Crop: {{ result }}</h3>
+
+{% endif %}
+
+{% endblock %}

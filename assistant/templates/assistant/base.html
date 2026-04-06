@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Farming Assistant</title>
+
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'assistant/css/style.css' %}">
+<script src="{% static 'assistant/js/script.js' %}"></script>
+
+</head>
+
+<body>
+
+<h1>AI Powered Farming Assistant</h1>
+
+<nav>
+<a href="/">Home</a>
+<a href="/dashboard/">Dashboard</a>
+<a href="/crop/">Crop Recommendation</a>
+<a href="/disease/">Disease Detection</a>
+<a href="/weather/">Weather</a>
+<a href="/chatbot/">Chatbot</a>
+</nav>
+
+<hr>
+
+{% block content %}
+
+{% endblock %}
+
+</body>
+</html>

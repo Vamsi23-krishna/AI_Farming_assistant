@@ -1,0 +1,23 @@
+{% extends 'assistant/base.html' %}
+
+{% block content %}
+
+<h2>Farmer Chatbot</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text" name="question" placeholder="Ask question">
+
+<button type="submit">Ask</button>
+
+</form>
+
+{% if answer %}
+
+<p>{{ answer }}</p>
+
+{% endif %}
+
+{% endblock %}

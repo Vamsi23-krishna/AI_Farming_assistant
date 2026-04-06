@@ -1,0 +1,17 @@
+body{
+font-family: Arial;
+margin: 40px;
+}
+
+nav a{
+margin: 10px;
+text-decoration: none;
+color: green;
+}
+
+button{
+padding: 8px;
+background: green;
+color: white;
+border: none;
+}

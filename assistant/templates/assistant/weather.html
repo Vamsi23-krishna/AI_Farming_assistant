@@ -1,0 +1,24 @@
+{% extends 'assistant/base.html' %}
+
+{% block content %}
+
+<h2>Weather Information</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text" name="city" placeholder="Enter city">
+
+<button type="submit">Check Weather</button>
+
+</form>
+
+{% if weather %}
+
+<p>Temperature: {{ weather.temp }}</p>
+<p>Humidity: {{ weather.humidity }}</p>
+
+{% endif %}
+
+{% endblock %}
